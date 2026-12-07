@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8ff">
+  <meta name="description" content="A modern digital growth studio for SEO, paid ads, social media and web experiences.">
+  <title>Orbit Studio — Digital Growth, Clearly Delivered</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Orbit Studio home"><span class="brand-mark">O</span><span>orbit<span class="brand-light">studio</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#process">How it works</a><a href="#work">Work</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="btn btn-quiet" id="open-login">Client login</button><a class="btn btn-primary" href="#contact">Start a project <span>↗</span></a><button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> Independent digital growth studio</div>
+        <h1>Make your next<br><span class="gradient-text">move matter.</span></h1>
+        <p class="hero-lede">A clear strategy, thoughtful creative and measurable digital execution — brought together in one focused workspace.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-large" href="#contact">Discuss your project <span>↗</span></a><a class="text-link" href="#process">Explore the process <span>↓</span></a></div>
+        <div class="trust-row"><div class="avatar-stack"><span>J</span><span>SEO</span><span>AD</span></div><div><strong>One accountable partner</strong><small>Strategy to delivery, in one place</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract digital growth illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="hero-core"><span class="core-spark">✳</span><strong>GROW</strong><small>with intention</small></div>
+        <div class="float-card card-top"><span class="mini-icon purple">↗</span><div><small>Growth direction</small><strong>Strategy first</strong></div></div>
+        <div class="float-card card-bottom"><span class="mini-icon mint">✓</span><div><small>Project visibility</small><strong>Always in sync</strong></div></div>
+        <div class="art-dot dot-one"></div><div class="art-dot dot-two"></div>
+      </div>
+    </section>
+    <section class="stats-band section-wrap">
+      <div class="stats-intro"><span class="eyebrow">THE STUDIO AT A GLANCE</span><p>Real progress.<br>Clearly tracked.</p></div>
+      <div class="stat"><strong id="stat-projects">—</strong><span>Projects delivered</span></div>
+      <div class="stat"><strong id="stat-clients">—</strong><span>Clients served</span></div>
+      <div class="stat"><strong id="stat-satisfaction">—</strong><span>Client satisfaction</span></div>
+      <p class="stats-note" id="stats-note">Live figures appear when connected to the project database.</p>
+    </section>
+    <section class="section-wrap section-block" id="services">
+      <div class="section-heading"><div><span class="eyebrow">WHAT WE DO</span><h2>Digital work, <span class="gradient-text">with direction.</span></h2></div><p>Focused services designed to help brands get found, build trust and turn attention into action.</p></div>
+      <div class="service-grid">
+        <article class="service-card service-lilac"><div class="service-symbol">⌕</div><span class="service-index">01 / DISCOVER</span><h3>SEO & organic growth</h3><p>Technical foundations, search intent, content planning and on-page improvements built for sustainable visibility.</p><a href="#contact">Explore service ↗</a></article>
+        <article class="service-card service-peach"><div class="service-symbol">◉</div><span class="service-index">02 / REACH</span><h3>Paid advertising</h3><p>Campaign strategy, audience research, creative testing and performance optimisation across major ad platforms.</p><a href="#contact">Explore service ↗</a></article>
+        <article class="service-card service-mint"><div class="service-symbol">✳</div><span class="service-index">03 / CONNECT</span><h3>Social media</h3><p>Content direction, publishing systems and community-first social strategy that keeps your brand consistent.</p><a href="#contact">Explore service ↗</a></article>
+        <article class="service-card service-blue"><div class="service-symbol">⌘</div><span class="service-index">04 / CONVERT</span><h3>Web & content</h3><p>Conversion-aware landing pages, website improvements and useful content that makes the next step obvious.</p><a href="#contact">Explore service ↗</a></article>
+      </div>
+    </section>
+    <section class="process-section" id="process"><div class="section-wrap section-block">
+      <div class="section-heading"><div><span class="eyebrow">A CLEAR PROJECT JOURNEY</span><h2>From first brief<br>to <span class="gradient-text">finished work.</span></h2></div><p>Know what is happening, what comes next and where your deliverables live — without chasing updates.</p></div>
+      <div class="journey">
+        <div class="journey-line"></div>
+        <article class="journey-step"><span class="step-number">01</span><div><small>ALIGN</small><h3>Discovery & brief</h3><p>Share your goals, audience, scope and what success should look like.</p></div></article>
+        <article class="journey-step"><span class="step-number">02</span><div><small>PLAN</small><h3>Strategy & proposal</h3><p>Receive a clear scope, timeline and project milestones before work begins.</p></div></article>
+        <article class="journey-step"><span class="step-number">03</span><div><small>CREATE</small><h3>Work in progress</h3><p>Follow progress, review updates and exchange files in your private workroom.</p></div></article>
+        <article class="journey-step"><span class="step-number">04</span><div><small>DELIVER</small><h3>Handover & certificate</h3><p>Get final files, completion confirmation and a downloadable project certificate.</p></div></article>
+      </div>
+    </div></section>
+    <section class="section-wrap section-block" id="work">
+      <div class="section-heading"><div><span class="eyebrow">SELECTED CAPABILITIES</span><h2>Built around <span class="gradient-text">your goals.</span></h2></div><p>Examples below describe the type of work available. Replace these with verified case studies before publishing.</p></div>
+      <div class="work-grid">
+        <article class="work-card work-large"><div class="work-visual visual-one"><div class="mock-window"><div class="mock-dots">● ● ●</div><div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span></div><b>Search visibility</b></div></div><div class="work-meta"><div><span>SEARCH STRATEGY</span><h3>Build a stronger organic foundation</h3></div><span class="work-arrow">↗</span></div></article>
+        <article class="work-card"><div class="work-visual visual-two"><div class="ad-tile"><small>CAMPAIGN CONCEPT</small><b>Right message.<br>Right audience.</b><span>TEST · LEARN · IMPROVE</span></div></div><div class="work-meta"><div><span>PAID MEDIA</span><h3>Performance-led campaigns</h3></div><span class="work-arrow">↗</span></div></article>
+      </div>
+      <p class="demo-disclaimer">Portfolio preview: illustrative concepts, not claims of completed client results.</p>
+    </section>
+    <section class="cta-section section-wrap" id="contact"><div class="cta-panel"><div><span class="eyebrow">HAVE A PROJECT IN MIND?</span><h2>Let's make the<br><span class="gradient-text">next step clear.</span></h2><p>Tell us what you are working towards. We will review the brief and follow up with the right next step.</p></div><form id="lead-form" class="lead-form"><label for="lead-name">Your name</label><input id="lead-name" name="name" required placeholder="Name"><label for="lead-email">Email address</label><input id="lead-email" name="email" type="email" required placeholder="you@example.com"><label for="lead-message">What do you need help with?</label><textarea id="lead-message" name="message" required rows="4" placeholder="A short description of your project..."></textarea><button class="btn btn-primary btn-large" type="submit">Send project enquiry ↗</button><p class="form-feedback" id="lead-feedback" aria-live="polite"></p></form></div></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">O</span><span>orbit<span class="brand-light">studio</span></span></a><p>Independent thinking. Connected digital work.</p><div class="footer-links"><a href="#" data-social="facebook">Facebook</a><a href="#" data-social="instagram">Instagram</a><a href="#" data-social="linkedin">LinkedIn</a><a href="#" data-social="youtube">YouTube</a></div><small>© <span id="year"></span> Orbit Studio. Replace the demo brand and social links in app.js.</small></footer>
+
+  <div class="modal-backdrop hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="modal auth-modal"><button class="modal-close" id="close-auth" aria-label="Close">×</button><span class="eyebrow">PRIVATE CLIENT AREA</span><h2 id="auth-title">Your project,<br><span class="gradient-text">in one place.</span></h2><div class="auth-tabs"><button class="active" data-auth-tab="login">Sign in</button><button data-auth-tab="signup">Create account</button></div><form id="auth-form"><label for="auth-email">Email address</label><input id="auth-email" type="email" required autocomplete="email" placeholder="you@example.com"><label for="auth-password">Password</label><input id="auth-password" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"><button class="btn btn-primary btn-block" id="auth-submit" type="submit">Sign in</button><p id="auth-feedback" class="form-feedback" aria-live="polite"></p></form><p class="modal-note">Your account is private. New accounts may require email confirmation, depending on Supabase settings.</p></div>
+  </div>
+  <div class="app-shell hidden" id="portal">
+    <aside class="portal-sidebar"><a class="brand" href="#home"><span class="brand-mark">O</span><span>orbit<span class="brand-light">studio</span></span></a><div class="portal-user"><div class="user-avatar" id="user-avatar">C</div><div><strong id="portal-user-email">Client</strong><small id="portal-user-role">Client workspace</small></div></div><nav class="portal-nav"><button class="active" data-view="overview">▦ Overview</button><button data-view="projects">◫ My projects</button><button data-view="workroom">↥ Workroom</button><button data-view="orders">＋ New request</button><button data-view="profile">⚙ Account</button><button class="admin-only hidden" data-view="admin">⌘ Admin desk</button></nav><button class="sidebar-exit" id="signout">← Sign out</button></aside>
+    <section class="portal-main"><header class="portal-topbar"><div><small>WORKSPACE / <span id="view-breadcrumb">OVERVIEW</span></small><h1 id="view-title">Your workspace</h1></div><button class="btn btn-quiet" id="back-home">← Public website</button></header>
+      <div class="portal-content">
+        <section class="view-panel" id="view-overview"><div class="welcome-panel"><div><span class="eyebrow">CLIENT WORKSPACE</span><h2>Good to have you<br><span class="gradient-text">back in the loop.</span></h2><p>Your project activity and next steps are collected here.</p></div><div class="welcome-orb">✳</div></div><div class="portal-stat-grid"><div class="portal-stat"><small>ACTIVE PROJECTS</small><strong id="my-active">0</strong></div><div class="portal-stat"><small>COMPLETED</small><strong id="my-completed">0</strong></div><div class="portal-stat"><small>FILES SHARED</small><strong id="my-files">0</strong></div></div><div class="panel-card"><div class="panel-heading"><div><span class="eyebrow">RECENT ACTIVITY</span><h3>Project updates</h3></div><button class="text-link" data-go="projects">All projects ↗</button></div><div id="recent-updates" class="empty-state">No updates yet. Your project activity will appear here.</div></div></section>
+        <section class="view-panel hidden" id="view-projects"><div class="panel-card"><div class="panel-heading"><div><span class="eyebrow">YOUR WORK</span><h3>Projects & milestones</h3></div></div><div id="projects-list" class="data-list empty-state">No projects have been added to your account yet.</div></div></section>
+        <section class="view-panel hidden" id="view-workroom"><div class="panel-card"><div class="panel-heading"><div><span class="eyebrow">SHARED FILES</span><h3>Digital workroom</h3></div></div><div class="upload-box"><label for="file-upload">Upload a file to your project <input id="file-upload" type="file"></label><small>Private storage. Maximum 25 MB per file in this starter setup.</small><p id="upload-feedback" class="form-feedback"></p></div><div id="files-list" class="data-list empty-state">No files shared yet.</div></div></section>
+        <section class="view-panel hidden" id="view-orders"><div class="panel-card form-card"><span class="eyebrow">START SOMETHING NEW</span><h3>Project request</h3><p>Describe the outcome you want. The studio will review the request and confirm scope and timing.</p><form id="order-form" class="stack-form"><label for="order-title">Project title</label><input id="order-title" required placeholder="e.g. SEO growth plan"><label for="order-service">Service</label><select id="order-service" required><option value="">Choose a service</option><option>SEO & organic growth</option><option>Paid advertising</option><option>Social media management</option><option>Website & content</option><option>Other / custom</option></select><label for="order-budget">Estimated budget (optional)</label><input id="order-budget" placeholder="e.g. 15000 BDT"><label for="order-details">Project details</label><textarea id="order-details" rows="5" required placeholder="Goals, audience, current situation and expected outcome..."></textarea><button class="btn btn-primary" type="submit">Submit request ↗</button><p id="order-feedback" class="form-feedback"></p></form></div></section>
+        <section class="view-panel hidden" id="view-profile"><div class="panel-card form-card"><span class="eyebrow">ACCOUNT SETTINGS</span><h3>Your account</h3><p id="profile-email"></p><p>Update your password using the password reset flow configured in Supabase Auth.</p><button class="btn btn-outline" id="reset-password">Send password reset email</button><p id="profile-feedback" class="form-feedback"></p></div></section>
+        <section class="view-panel hidden" id="view-admin"><div class="admin-toolbar"><div><span class="eyebrow">OWNER ONLY</span><h3>Operations overview</h3></div><button class="btn btn-outline" id="refresh-admin">Refresh data</button></div><div class="portal-stat-grid"><div class="portal-stat"><small>ALL PROJECTS</small><strong id="admin-projects-count">0</strong></div><div class="portal-stat"><small>OPEN REQUESTS</small><strong id="admin-orders-count">0</strong></div><div class="portal-stat"><small>CLIENTS</small><strong id="admin-clients-count">0</strong></div></div><div class="panel-card"><div class="panel-heading"><h3>Project management</h3></div><div id="admin-projects" class="data-list"></div></div><div class="panel-card"><div class="panel-heading"><h3>Incoming requests</h3></div><div id="admin-orders" class="data-list"></div></div><div class="panel-card form-card"><h3>Create / update project</h3><form id="admin-project-form" class="stack-form"><input type="hidden" id="admin-project-id"><label for="admin-client-id">Client user ID</label><input id="admin-client-id" required placeholder="Paste the client's auth user ID"><label for="admin-project-title">Project title</label><input id="admin-project-title" required><label for="admin-project-service">Service</label><input id="admin-project-service" required><label for="admin-project-status">Status</label><select id="admin-project-status"><option>Discovery</option><option>Planning</option><option>In progress</option><option>Review</option><option>Completed</option><option>On hold</option></select><label for="admin-project-progress">Progress (%)</label><input id="admin-project-progress" type="number" min="0" max="100" value="0"><label for="admin-project-description">Description</label><textarea id="admin-project-description" rows="3"></textarea><button class="btn btn-primary" type="submit">Save project</button><p id="admin-feedback" class="form-feedback"></p></form></div></section>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body></html>
